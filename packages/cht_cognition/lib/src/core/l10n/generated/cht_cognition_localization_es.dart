@@ -18,6 +18,31 @@ class ChtCognitionLocalizationEs extends ChtCognitionLocalization {
   String get continueButton => 'Continuar';
 
   @override
+  String get nBackInstructionsTitle => 'Cómo Jugar';
+
+  @override
+  String get nBackInstructionsBody =>
+      'Verás imágenes, una a la vez. ¿Es esta imagen la MISMA que la anterior?';
+
+  @override
+  String get nBackInstructionsDemoTitle => 'Mira cómo funciona';
+
+  @override
+  String get nBackInstructionsPrevious => 'Anterior';
+
+  @override
+  String get nBackInstructionsNow => 'Ahora';
+
+  @override
+  String get nBackInstructionsReminder => 'Responde rápido y con precisión.';
+
+  @override
+  String get nBackInstructionsPreviewCaption => 'vista de los botones';
+
+  @override
+  String get nBackInstructionsBegin => 'Comenzar Tarea';
+
+  @override
   String get genericTaskInstructions => 'Instrucciones para tarea cognitiva';
 
   @override

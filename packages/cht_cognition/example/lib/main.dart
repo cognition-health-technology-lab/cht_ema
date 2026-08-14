@@ -117,6 +117,8 @@ class CognitiveTasksList extends StatelessWidget {
                 context,
                 MaterialPageRoute<void>(
                   builder: (context) => NBackTask(
+                    instructionsPageBuilder: ({required context, required onFinished}) =>
+                        NBackInstructionsPage(onFinished: onFinished),
                     processData: printData,
                     participantId: 'p1',
                     sessionId: 's1',

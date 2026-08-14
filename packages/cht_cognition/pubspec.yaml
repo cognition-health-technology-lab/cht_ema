@@ -31,3 +31,4 @@ flutter:
   generate: true
   assets:
     - lib/src/core/l10n/
+    - lib/src/n_back_task/assets/
