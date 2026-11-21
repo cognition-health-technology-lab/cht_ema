@@ -62,8 +62,7 @@ class _NBackInstructionsPageState extends State<NBackInstructionsPage> {
   bool get _isFirst => _step == 0;
   _DemoStep? get _previous => _isFirst ? null : _demoSequence[_step - 1];
 
-  bool get _isMatch =>
-      !_isFirst && _current.image == _previous!.image;
+  bool get _isMatch => !_isFirst && _current.image == _previous!.image;
 
   String _verdictText(ChtCognitionLocalization loc) {
     if (_isFirst) return loc.nBackTaskMatch == 'Match' ? 'Watch' : 'Mira';
@@ -107,10 +106,9 @@ class _NBackInstructionsPageState extends State<NBackInstructionsPage> {
               const SizedBox(height: 14),
               Text(
                 loc.nBackInstructionsReminder,
-                style: Theme.of(context)
-                    .textTheme
-                    .bodySmall
-                    ?.copyWith(color: Colors.grey.shade600),
+                style: Theme.of(
+                  context,
+                ).textTheme.bodySmall?.copyWith(color: Colors.grey.shade600),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 12),
@@ -135,10 +133,9 @@ class _NBackInstructionsPageState extends State<NBackInstructionsPage> {
                 padding: const EdgeInsets.only(top: 4),
                 child: Text(
                   loc.nBackInstructionsPreviewCaption,
-                  style: Theme.of(context)
-                      .textTheme
-                      .bodySmall
-                      ?.copyWith(color: Colors.grey.shade500),
+                  style: Theme.of(
+                    context,
+                  ).textTheme.bodySmall?.copyWith(color: Colors.grey.shade500),
                   textAlign: TextAlign.center,
                 ),
               ),
@@ -184,8 +181,7 @@ class _DemoBox extends StatelessWidget {
   Widget _slot(String label, String? image, {bool isNow = false}) {
     return Column(
       children: [
-        Text(label,
-            style: const TextStyle(fontSize: 11, color: Colors.grey)),
+        Text(label, style: const TextStyle(fontSize: 11, color: Colors.grey)),
         const SizedBox(height: 4),
         Container(
           width: 84,
@@ -208,6 +204,7 @@ class _DemoBox extends StatelessWidget {
               ? const SizedBox.shrink()
               : Image.asset(
                   '$_assetPath$image.png',
+                  package: 'cht_cognition',
                   fit: BoxFit.contain,
                 ),
         ),
@@ -226,12 +223,15 @@ class _DemoBox extends StatelessWidget {
       ),
       child: Column(
         children: [
-          Text(title,
-              style: const TextStyle(
-                  fontSize: 11,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.5,
-                  color: Colors.grey)),
+          Text(
+            title,
+            style: const TextStyle(
+              fontSize: 11,
+              fontWeight: FontWeight.w700,
+              letterSpacing: 0.5,
+              color: Colors.grey,
+            ),
+          ),
           const SizedBox(height: 10),
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -239,8 +239,11 @@ class _DemoBox extends StatelessWidget {
               _slot(previousLabel, previousImage),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 8),
-                child: Icon(Icons.arrow_forward,
-                    color: Color(0xFF01696F), size: 22),
+                child: Icon(
+                  Icons.arrow_forward,
+                  color: Color(0xFF01696F),
+                  size: 22,
+                ),
               ),
               _slot(nowLabel, currentImage, isNow: true),
             ],
