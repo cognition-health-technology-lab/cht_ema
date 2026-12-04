@@ -12,9 +12,17 @@
   "@continueButton": {
     "description": "Default message presented on the `continue button`"
   },
-  "goNoGoDefaultInstructions": "Instrucciones para tarea de Ir/No-Ir",
+  "goNoGoInstructionsTitle": "Instrucciones",
+  "@goNoGoInstructionsTitle": {
+    "description": "Title of the Go/No-Go instructions page"
+  },
+  "goNoGoDefaultInstructions": "Presiona la pantalla cuando veas verde, pero no la presiones cuando veas rojo.",
   "@goNoGoDefaultInstructions": {
     "description": "Instructions for Go/No-Go task"
+  },
+  "goNoGoStartTaskButton": "Iniciar tarea",
+  "@goNoGoStartTaskButton": {
+    "description": "Button that starts the Go/No-Go task from its instructions page"
   },
   "nBackDefaultInstructions": "Instrucciones para tarea N-Back",
   "@nBackDefaultInstructions": {

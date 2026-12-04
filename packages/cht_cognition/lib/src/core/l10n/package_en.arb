@@ -12,9 +12,17 @@
   "@continueButton": {
     "description": "Default message presented on the `continue button`"
   },
-  "goNoGoDefaultInstructions": "Go/No-Go task instructions",
+  "goNoGoInstructionsTitle": "Instructions",
+  "@goNoGoInstructionsTitle": {
+    "description": "Title of the Go/No-Go instructions page"
+  },
+  "goNoGoDefaultInstructions": "Press the screen when you see green, but don't press when you see red.",
   "@goNoGoDefaultInstructions": {
     "description": "Instructions for Go/No-Go task"
+  },
+  "goNoGoStartTaskButton": "Start Task",
+  "@goNoGoStartTaskButton": {
+    "description": "Button that starts the Go/No-Go task from its instructions page"
   },
   "nBackDefaultInstructions": "N-Back task instructions",
   "@nBackDefaultInstructions": {
