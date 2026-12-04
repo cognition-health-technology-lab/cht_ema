@@ -18,8 +18,14 @@ class ChtCognitionLocalizationEs extends ChtCognitionLocalization {
   String get continueButton => 'Continuar';
 
   @override
+  String get goNoGoInstructionsTitle => 'Instrucciones';
+
+  @override
   String get goNoGoDefaultInstructions =>
-      'Instrucciones para tarea de Ir/No-Ir';
+      'Presiona la pantalla cuando veas verde, pero no la presiones cuando veas rojo.';
+
+  @override
+  String get goNoGoStartTaskButton => 'Iniciar tarea';
 
   @override
   String get nBackDefaultInstructions => 'Instrucciones para tarea N-Back';

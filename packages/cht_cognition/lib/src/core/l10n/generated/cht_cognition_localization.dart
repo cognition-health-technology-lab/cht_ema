@@ -119,11 +119,23 @@ abstract class ChtCognitionLocalization {
   /// **'Continue'**
   String get continueButton;
 
+  /// Title of the Go/No-Go instructions page
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions'**
+  String get goNoGoInstructionsTitle;
+
   /// Instructions for Go/No-Go task
   ///
   /// In en, this message translates to:
-  /// **'Go/No-Go task instructions'**
+  /// **'Press the screen when you see green, but don\'t press when you see red.'**
   String get goNoGoDefaultInstructions;
+
+  /// Button that starts the Go/No-Go task from its instructions page
+  ///
+  /// In en, this message translates to:
+  /// **'Start Task'**
+  String get goNoGoStartTaskButton;
 
   /// Instructions for N-Back task
   ///

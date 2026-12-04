@@ -18,7 +18,14 @@ class ChtCognitionLocalizationEn extends ChtCognitionLocalization {
   String get continueButton => 'Continue';
 
   @override
-  String get goNoGoDefaultInstructions => 'Go/No-Go task instructions';
+  String get goNoGoInstructionsTitle => 'Instructions';
+
+  @override
+  String get goNoGoDefaultInstructions =>
+      'Press the screen when you see green, but don\'t press when you see red.';
+
+  @override
+  String get goNoGoStartTaskButton => 'Start Task';
 
   @override
   String get nBackDefaultInstructions => 'N-Back task instructions';
