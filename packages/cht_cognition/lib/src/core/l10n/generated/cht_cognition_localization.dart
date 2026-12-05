@@ -119,6 +119,55 @@ abstract class ChtCognitionLocalization {
   /// **'Continue'**
   String get continueButton;
 
+  /// Title of the n-back task instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'How to Play'**
+  String get nBackInstructionsTitle;
+
+  /// Body text of the n-back task instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'You will see pictures, one at a time. Is this picture the SAME as the one just before?'**
+  String get nBackInstructionsBody;
+
+  /// Heading for the animated example on the n-back instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'Watch how it works'**
+  String get nBackInstructionsDemoTitle;
+
+  /// Label for the previous-stimulus slot in the n-back instructions demo
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get nBackInstructionsPrevious;
+
+  /// Label for the current-stimulus slot in the n-back instructions demo
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get nBackInstructionsNow;
+
+  /// Reminder text on the n-back instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'Respond fast and accurately.'**
+  String get nBackInstructionsReminder;
+
+  /// Caption under the response button preview on the n-back instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'response buttons preview'**
+  String get nBackInstructionsPreviewCaption;
+
+  /// Begin button label on the n-back instructions screen
+  ///
+  /// In en, this message translates to:
+  /// **'Begin Task'**
+  String get nBackInstructionsBegin;
+
+  /// Instructions for cognitive task
   /// Instructions for Go/No-Go task
   ///
   /// In en, this message translates to:

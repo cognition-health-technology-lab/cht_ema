@@ -12,6 +12,38 @@
   "@continueButton": {
     "description": "Default message presented on the `continue button`"
   },
+  "nBackInstructionsTitle": "How to Play",
+  "@nBackInstructionsTitle": {
+    "description": "Title of the n-back task instructions screen"
+  },
+  "nBackInstructionsBody": "You will see pictures, one at a time. Is this picture the SAME as the one just before?",
+  "@nBackInstructionsBody": {
+    "description": "Body text of the n-back task instructions screen"
+  },
+  "nBackInstructionsDemoTitle": "Watch how it works",
+  "@nBackInstructionsDemoTitle": {
+    "description": "Heading for the animated example on the n-back instructions screen"
+  },
+  "nBackInstructionsPrevious": "Previous",
+  "@nBackInstructionsPrevious": {
+    "description": "Label for the previous-stimulus slot in the n-back instructions demo"
+  },
+  "nBackInstructionsNow": "Now",
+  "@nBackInstructionsNow": {
+    "description": "Label for the current-stimulus slot in the n-back instructions demo"
+  },
+  "nBackInstructionsReminder": "Respond fast and accurately.",
+  "@nBackInstructionsReminder": {
+    "description": "Reminder text on the n-back instructions screen"
+  },
+  "nBackInstructionsPreviewCaption": "response buttons preview",
+  "@nBackInstructionsPreviewCaption": {
+    "description": "Caption under the response button preview on the n-back instructions screen"
+  },
+  "nBackInstructionsBegin": "Begin Task",
+  "@nBackInstructionsBegin": {
+    "description": "Begin button label on the n-back instructions screen"
+  },
   "goNoGoDefaultInstructions": "Go/No-Go task instructions",
   "@goNoGoDefaultInstructions": {
     "description": "Instructions for Go/No-Go task"
