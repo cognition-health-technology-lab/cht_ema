@@ -44,9 +44,13 @@
   "@nBackInstructionsBegin": {
     "description": "Begin button label on the n-back instructions screen"
   },
-  "genericTaskInstructions": "Instrucciones para tarea cognitiva",
-  "@genericTaskInstructions": {
-    "description": "Instructions for cognitive task"
+  "goNoGoDefaultInstructions": "Instrucciones para tarea de Go-No-Go",
+  "@goNoGoDefaultInstructions": {
+    "description": "Instructions for Go/No-Go task"
+  },
+  "nBackDefaultInstructions": "Instrucciones para tarea N-Back",
+  "@nBackDefaultInstructions": {
+    "description": "Instructions for N-Back task"
   },
   "restMessageMain": "Descansa",
   "@restMessageMain": {

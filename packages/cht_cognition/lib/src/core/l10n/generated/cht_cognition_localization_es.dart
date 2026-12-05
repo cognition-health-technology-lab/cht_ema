@@ -43,7 +43,11 @@ class ChtCognitionLocalizationEs extends ChtCognitionLocalization {
   String get nBackInstructionsBegin => 'Comenzar Tarea';
 
   @override
-  String get genericTaskInstructions => 'Instrucciones para tarea cognitiva';
+  String get goNoGoDefaultInstructions =>
+      'Instrucciones para tarea de Go/No-Go';
+
+  @override
+  String get nBackDefaultInstructions => 'Instrucciones para tarea N-Back';
 
   @override
   String get restMessageMain => 'Descansa';
